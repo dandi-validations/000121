@@ -1,0 +1,44 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:10:14,904 [    INFO] Validating 15 files
+2026-12-23 14:10:28,046 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:28,676 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:29,189 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:29,357 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:29,358 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:29,710 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:29,777 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:29,785 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:10:46,001 [    INFO] [1/15] sub-JenkinsC/sub-JenkinsC_ses-20151015T151424_behavior+ecephys.nwb: OK
+2026-12-23 14:10:46,006 [    INFO] [2/15] sub-JenkinsC/sub-JenkinsC_ses-20150924T154125_behavior+ecephys.nwb: OK
+2026-12-23 14:10:49,197 [    INFO] [3/15] sub-JenkinsC/sub-JenkinsC_ses-20151002T143706_behavior+ecephys.nwb: OK
+2026-12-23 14:10:49,332 [    INFO] [4/15] sub-JenkinsC/sub-JenkinsC_ses-20151001T150307_behavior+ecephys.nwb: OK
+2026-12-23 14:10:50,050 [    INFO] [5/15] sub-JenkinsC/sub-JenkinsC_ses-20160127T110630_behavior+ecephys.nwb: OK
+2026-12-23 14:10:50,200 [    INFO] [6/15] sub-JenkinsC/sub-JenkinsC_ses-20151009T150007_behavior+ecephys.nwb: OK
+2026-12-23 14:10:51,003 [    INFO] [7/15] sub-JenkinsC/sub-JenkinsC_ses-20150925T151743_behavior+ecephys.nwb: OK
+2026-12-23 14:10:51,957 [    INFO] [8/15] sub-JenkinsC/sub-JenkinsC_ses-20160128T160749_behavior+ecephys.nwb: OK
+2026-12-23 14:11:04,637 [    INFO] [9/15] sub-Reggie/sub-Reggie_ses-20170115T125333_behavior+ecephys.nwb: OK
+2026-12-23 14:11:06,541 [    INFO] [10/15] sub-Reggie/sub-Reggie_ses-20170118T094022_behavior+ecephys.nwb: OK
+2026-12-23 14:11:08,245 [    INFO] [11/15] sub-Reggie/sub-Reggie_ses-20170117T104643_behavior+ecephys.nwb: OK
+2026-12-23 14:11:10,222 [    INFO] [12/15] sub-Reggie/sub-Reggie_ses-20170124T094957_behavior+ecephys.nwb: OK
+2026-12-23 14:11:11,582 [    INFO] [13/15] sub-Reggie/sub-Reggie_ses-20170116T102856_behavior+ecephys.nwb: OK
+2026-12-23 14:11:12,016 [    INFO] [14/15] sub-Reggie/sub-Reggie_ses-20170119T123128_behavior+ecephys.nwb: OK
+2026-12-23 14:11:12,497 [    INFO] [15/15] sub-Reggie/sub-Reggie_ses-20170125T100800_behavior+ecephys.nwb: OK
+2026-12-23 14:11:13,859 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 15
+By severity:
+  INFO: 15
+By validator:
+  dandi: 15
+By standard:
+  DANDI-LAYOUT: 15
+2026-12-23 14:11:13,860 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.10.12Z-3942.log
+2026-12-23 14:11:14,495 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.11.14Z-9091.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 

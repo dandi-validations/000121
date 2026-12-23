@@ -1,0 +1,55 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000121 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20150924T154125_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20151001T150307_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20151009T150007_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20150925T151743_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20151002T143706_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20151015T151424_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20160127T110630_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-Reggie/sub-Reggie_ses-20170116T102856_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-Reggie/sub-Reggie_ses-20170115T125333_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-JenkinsC/sub-JenkinsC_ses-20160128T160749_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-Reggie/sub-Reggie_ses-20170118T094022_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-Reggie/sub-Reggie_ses-20170119T123128_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-Reggie/sub-Reggie_ses-20170124T094957_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-Reggie/sub-Reggie_ses-20170125T100800_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000121/sub-Reggie/sub-Reggie_ses-20170117T104643_behavior+ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 15)
+Registered 15 of 15 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000121 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/000121/000121/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000121/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
